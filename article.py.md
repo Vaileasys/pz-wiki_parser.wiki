@@ -1,5 +1,3 @@
-# `article.py`
-
 ## Overview
 The `article` module is designed to use the output of other modules to create ready to use wiki articles.
 

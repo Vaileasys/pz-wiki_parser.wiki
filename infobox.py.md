@@ -1,5 +1,3 @@
-# `infobox.py`
-
 ## Overview
 The `infobox` module is designed to create infoboxes based on the parsed code of an item.
 
