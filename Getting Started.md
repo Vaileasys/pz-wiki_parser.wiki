@@ -6,7 +6,7 @@ Welcome to the **Getting Started** section. This section will guide you through 
 - [Installation](#Installation)  
   Install the parser itself.
 
-- [First Time Setup](#First Time Setup)  
+- [First Time Setup](#first-time-setup)  
   Initial setup steps after installation.
 
 - [Resources](#Resources)  
