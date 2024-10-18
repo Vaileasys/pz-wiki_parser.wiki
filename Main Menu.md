@@ -136,3 +136,6 @@ The **Dev** menu is for module testing and contains the following option:
 ---
 
 This page organizes all the main menu options for the **PZwiki Parser** into one location, giving you a comprehensive overview of the available functionality. Each module is linked to its respective documentation page for further details.
+
+---
+### < [Usage](./Usage) | [Modules](./Modules) >

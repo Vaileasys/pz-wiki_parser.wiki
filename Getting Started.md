@@ -120,4 +120,4 @@ To make changes to the `config.ini` file, open the file and adjust the values yo
 * `version`: The version of your project zomboid installation, or resource files.
 
 ---
-
+### < [Home](./Home) | [Usage](./Usage) >

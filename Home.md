@@ -104,3 +104,6 @@ The resources folder contains essential data and files needed for the parser to 
 `item_id_dictionary.csv`: A CSV file containing a list of items and their corresponding IDs currently on the wiki. This should be included in your repo. Otherwise, can be found [here](https://drive.google.com/file/d/1Gjl7WJMm7qYaJ5S_J2FtM1iTlyfLI-z8/view)
 
 `icons.csv`: PLACEHOLDER
+
+---
+### | [Getting Started](./Getting-Started) >

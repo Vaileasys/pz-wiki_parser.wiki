@@ -16,3 +16,6 @@ _Most scripts will prompt the user for a language code (default 'en') which is u
 
 - [Example Usage](./Example-Usage)  
   A practical example of how to use the parser with sample data or commands.
+
+---
+### < [Getting Started](./Getting-Started) | [Main Menu](./Main-Menu) >
