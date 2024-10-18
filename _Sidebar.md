@@ -1,5 +1,6 @@
-# Project Documentation
+# PZ-wiki_parser documentation
 
+## Table of Contents
 - [Home](Home)
 - [Getting Started](./Getting-Started)
 
