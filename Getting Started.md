@@ -100,7 +100,7 @@ _`icons.csv` and `item_id_dictionary.csv` are included with the package. The lat
 ---
 
 # Configuration
-The parser allows you to adjust various settings using the `config.ini` file, or through the program's main menu. Below are the details on how to configure and customize the parser.
+The parser allows you to adjust various settings using the `config.ini` file, or through the program's [main menu](./Main Menu). Below are the details on how to configure and customize the parser.
 
 The config file is managed by `config_manager.py`.
 
